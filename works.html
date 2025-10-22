@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karya - Bagus Prasojo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+
+  <style>
+    /* --- STYLE TAMBAHAN UNTUK RAPIH DAN ADA GARIS PEMBATAS --- */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background-color: #fafafa;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 2px solid #eee;
+      padding: 1rem 0;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      color: #111;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #0077ff;
+    }
+
+    /* --- WORK SECTION --- */
+    main.works {
+      padding: 3rem 0;
+    }
+
+    main.works header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    main.works header h2 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .work-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .work-item {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-left: 5px solid red;
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .work-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .work-item img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .work-item h3 {
+      margin: 0.5rem 0;
+      font-size: 1.3rem;
+      color: #222;
+    }
+
+    .work-item p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .work-divider {
+      border-top: 2px solid #ddd;
+      margin: 2rem 0;
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      border-top: 2px solid #eee;
+      background-color: #fff;
+      margin-top: 3rem;
+    }
+
+    .socials a {
+      margin: 0 0.5rem;
+      display: inline-block;
+      transition: transform 0.3s;
+    }
+
+    .socials a:hover {
+      transform: scale(1.2);
+    }
+
+    footer p {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .work-item {
+        border-left: none;
+        border-top: 4px solid #0077ff;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar container">
+      <h1 class="logo">Bagus.</h1>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="works.html" class="active">Works</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Works Section -->
+  <main class="container works">
+    <header>
+      <h2>Karya & Keahlian Saya</h2>
+      <p>Beberapa bidang yang saya tekuni, hasil dari pengalaman dan kreativitas yang saya kembangkan.</p>
+    </header>
+
+    <section class="work-list">
+      <article class="work-item">
+        <a href="work-detail.html">
+          <img src="https://via.placeholder.com/300x200" alt="Mixing Mastering" />
+          <h3>Mixing & Mastering Song</h3>
+          <p>Mengolah rekaman mentah menjadi hasil audio profesional dengan keseimbangan suara yang jernih dan berkualitas tinggi.</p>
+        </a>
+      </article>
+
+      <div class="work-divider"></div>
+
+      <article class="work-item">
+        <img src="https://via.placeholder.com/300x200" alt="Web Development" />
+        <h3>Web Development</h3>
+        <p>Membangun website modern dan responsif menggunakan HTML, CSS, serta JavaScript dengan performa dan tampilan optimal di semua perangkat.</p>
+      </article>
+
+      <div class="work-divider"></div>
+
+      <article class="work-item">
+        <img src="https://via.placeholder.com/300x200" alt="Phone Fixer" />
+        <h3>Software & Hardware Phone Fixer</h3>
+        <p>Menangani permasalahan perangkat lunak dan perangkat keras ponsel dengan cepat, efektif, dan hasil maksimal.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <section class="socials">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="Facebook" width="20" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384017.png" alt="https://ellenacry666.github.io/pretemuan3/" width="20" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384014.png" alt="Twitter" width="20" /></a>
+    </section>
+    <p>&copy; 2025 Bagus Prasojo. Semua hak dilindungi.</p>
+  </footer>
+</body>
+</html>

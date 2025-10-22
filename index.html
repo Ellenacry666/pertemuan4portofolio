@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bagus Prasojo | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Bagus Prasojo</h1>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h2>Hi, I am <span>Bagus Prasojo</span><br>Creative Technologist</h2>
+        <p>Mahasiswa Universitas HarkatNegeri. Web developer, data analyst, bot maker, software & hardware fixer, videographer, and music audio mixing mastering enthusiast.</p>
+        <a href="#" class="btn">Download Resume</a>
+      </div>
+      <div class="hero-img">
+        <img src="a.jpeg" alt="Bagus Prasojo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Recent Posts ===== -->
+  <section class="recent-posts">
+    <div class="section-header">
+      <h3>Recent Posts</h3>
+      <a href="blog.html">View All</a>
+    </div>
+
+    <div class="posts">
+      <article>
+        <h4>Membuat Website Portfolio Modern</h4>
+        <p>22 Okt 2025 | Web Design, HTML</p>
+        <p>Panduan langkah demi langkah membangun website portfolio dengan HTML5 dan CSS modern.</p>
+      </article>
+      <article>
+        <h4>Mengenal Dasar Bot Discord Otomatis</h4>
+        <p>15 Okt 2025 | Python, Automation</p>
+        <p>Cara membuat bot Discord yang dapat memantau dan merespons perubahan data real-time.</p>
+      </article>
+      <article>
+        <h4>Optimasi SEO untuk Developer</h4>
+        <p>5 Okt 2025 | Marketing, Web Dev</p>
+        <p>Langkah mudah agar website kamu tampil lebih atas di mesin pencari tanpa ribet.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Featured Works ===== -->
+  <section class="featured-works">
+    <h3>Featured Works</h3>
+    <div class="work-list">
+      <div class="work-item">
+        <img src="c.jpg" alt="">
+        <div>
+          <h4>Dashboard Analytics</h4>
+          <p><span>2025</span> | Data Visualization</p>
+          <p>Dashboard interaktif untuk menampilkan data penjualan dan analisis pelanggan secara real-time.</p>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="e.jpg" alt="">
+        <div>
+          <h4>Vector Portraits</h4>
+          <p><span>2024</span> | Illustration</p>
+          <p>Koleksi ilustrasi vektor bergaya pop-art dengan detail dan warna menarik.</p>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="e.png" alt="">
+        <div>
+          <h4>Typography Exploration</h4>
+          <p><span>2023</span> | Design</p>
+          <p>Eksperimen tipografi kreatif dengan fokus pada bentuk huruf dan kontras visual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Bagus Prasojo. All rights reserved.</p>
+    <div class="socials">
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+      <a href="#">💼</a>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
